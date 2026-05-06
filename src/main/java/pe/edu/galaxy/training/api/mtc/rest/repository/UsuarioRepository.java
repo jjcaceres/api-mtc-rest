@@ -1,0 +1,11 @@
+package pe.edu.galaxy.training.api.mtc.rest.repository;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+import pe.edu.galaxy.training.api.mtc.rest.entity.UsuarioEntity;
+
+import java.util.Optional;
+
+public interface UsuarioRepository extends JpaRepository<UsuarioEntity, Long> {
+
+    Optional<UsuarioEntity> findByUsername(String username);
+}
